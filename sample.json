@@ -1,0 +1,195 @@
+{
+  "fetchedAt": "2027-01-01T07:57:57.384Z",
+  "stale": false,
+  "truncated": false,
+  "tasks": [
+    {
+      "key": "DEMO-1",
+      "summary": "Fix the sign-up form on small screens",
+      "status": "In Progress",
+      "statusCategory": null,
+      "priority": "High",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2026-12-29",
+      "updated": "2026-12-31T07:57:57.384Z",
+      "flags": [
+        "overdue",
+        "high"
+      ]
+    },
+    {
+      "key": "DEMO-2",
+      "summary": "Write the release notes",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "Medium",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2026-12-31",
+      "updated": "2026-12-26T07:57:57.384Z",
+      "flags": [
+        "overdue"
+      ]
+    },
+    {
+      "key": "DEMO-3",
+      "summary": "Answer the supplier questions",
+      "status": "In Review",
+      "statusCategory": null,
+      "priority": "Highest",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-01",
+      "updated": "2026-12-31T19:57:57.384Z",
+      "flags": [
+        "dueSoon",
+        "high"
+      ]
+    },
+    {
+      "key": "DEMO-4",
+      "summary": "Update the onboarding checklist",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "Low",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-03",
+      "updated": "2026-12-29T07:57:57.384Z",
+      "flags": [
+        "dueSoon"
+      ]
+    },
+    {
+      "key": "DEMO-5",
+      "summary": "Check the backup restore steps",
+      "status": "In Progress",
+      "statusCategory": null,
+      "priority": "Medium",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-04",
+      "updated": "2026-12-30T07:57:57.384Z",
+      "flags": [
+        "dueSoon"
+      ]
+    },
+    {
+      "key": "DEMO-6",
+      "summary": "Plan next month's workshop",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "Medium",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-10",
+      "updated": "2026-12-12T07:57:57.384Z",
+      "flags": [
+        "stale"
+      ]
+    },
+    {
+      "key": "DEMO-7",
+      "summary": "Clean up old test accounts",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "Low",
+      "type": "Task",
+      "project": "DEMO",
+      "due": null,
+      "updated": "2026-11-17T07:57:57.384Z",
+      "flags": [
+        "stale"
+      ]
+    },
+    {
+      "key": "DEMO-8",
+      "summary": "Review the new logo files",
+      "status": "In Review",
+      "statusCategory": null,
+      "priority": "Medium",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-06",
+      "updated": "2026-12-31T07:57:57.384Z",
+      "flags": []
+    },
+    {
+      "key": "DEMO-9",
+      "summary": "Reply to the partner proposal",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "High",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-02",
+      "updated": "2026-12-28T07:57:57.384Z",
+      "flags": [
+        "dueSoon",
+        "high"
+      ]
+    },
+    {
+      "key": "DEMO-10",
+      "summary": "Add alt text to the gallery",
+      "status": "In Progress",
+      "statusCategory": null,
+      "priority": "Low",
+      "type": "Task",
+      "project": "DEMO",
+      "due": null,
+      "updated": "2026-12-16T07:57:57.384Z",
+      "flags": [
+        "stale"
+      ]
+    },
+    {
+      "key": "DEMO-11",
+      "summary": "Renew the domain name",
+      "status": "To Do",
+      "statusCategory": null,
+      "priority": "Highest",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-15",
+      "updated": "2026-12-24T07:57:57.384Z",
+      "flags": [
+        "high"
+      ]
+    },
+    {
+      "key": "DEMO-12",
+      "summary": "Draft the quarterly summary",
+      "status": "In Progress",
+      "statusCategory": null,
+      "priority": "Medium",
+      "type": "Task",
+      "project": "DEMO",
+      "due": "2027-01-08",
+      "updated": "2026-12-30T07:57:57.384Z",
+      "flags": []
+    }
+  ],
+  "counts": {
+    "total": 12,
+    "overdue": 2,
+    "dueSoon": 4,
+    "high": 4,
+    "stale": 3
+  },
+  "byStatus": [
+    {
+      "status": "To Do",
+      "count": 6
+    },
+    {
+      "status": "In Progress",
+      "count": 4
+    },
+    {
+      "status": "In Review",
+      "count": 2
+    }
+  ]
+}
