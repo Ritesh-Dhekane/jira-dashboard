@@ -165,7 +165,7 @@
   function listCard(data) {
     const rows = data.tasks.filter((t) => (!state.status || t.status === state.status) && (!state.flag || t.flags.includes(state.flag)));
     rows.sort((a, b) => (a.due ?? "9999").localeCompare(b.due ?? "9999") || a.key.localeCompare(b.key, undefined, { numeric: true }));
-    const search = h("input", { type: "search", placeholder: "Search key or title", "aria-label": "Search tasks", value: state.search, autocomplete: "off" });
+    const search = h("input", { id: "search", type: "search", placeholder: "Search key or title", "aria-label": "Search tasks", value: state.search, autocomplete: "off" });
     search.addEventListener("input", () => {
       state.search = search.value;
       renderRows();
@@ -220,6 +220,7 @@
 
   function render() {
     const focusId = document.activeElement?.id;
+    const caret = document.activeElement?.selectionStart;
     let view;
     if (state.needLogin) view = loginForm();
     else if (state.data) {
@@ -229,7 +230,11 @@
     } else if (state.error) view = [header(null), errorView(state.error)];
     else view = h("p", { class: "note" }, "Loading…");
     app.replaceChildren(...[view].flat(2));
-    if (focusId) document.getElementById(focusId)?.focus();
+    if (focusId) {
+      const el = document.getElementById(focusId);
+      el?.focus();
+      if (caret != null) el?.setSelectionRange(caret, caret); // a redraw must not move the cursor while typing
+    }
   }
 
   function startRefresh() {
