@@ -75,7 +75,7 @@
         state.data = null;
       } else if (res.ok) {
         state.needLogin = false;
-        state.data = body;
+        state.data = cfg.shift ? cfg.shift(body) : body; // demo only
         state.error = null;
       } else {
         state.error = body;
